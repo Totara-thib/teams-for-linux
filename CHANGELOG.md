@@ -1,5 +1,18 @@
 # Changelog
 
+## [2.36.0](https://github.com/IsmaelMartinez/teams-for-linux/compare/v2.35.1...v2.36.0) (2026-12-17)
+
+
+### Features
+
+* **config:** remove legacy flat configuration names ([#3353](https://github.com/IsmaelMartinez/teams-for-linux/issues/3353)) ([be88364](https://github.com/IsmaelMartinez/teams-for-linux/commit/be88364adc89848a3b2574823ea21b999d21659b))
+
+
+### Bug Fixes
+
+* **idle:** restore Away-on-idle by resolving Teams coreServices on React 18 roots ([#3360](https://github.com/IsmaelMartinez/teams-for-linux/issues/3360)) ([1613a88](https://github.com/IsmaelMartinez/teams-for-linux/commit/1613a88f5c718b35261f4cc3cac5a3bcd9aae3bf))
+* **snap:** pass ibus the Wayland session's address so typing works ([#3348](https://github.com/IsmaelMartinez/teams-for-linux/issues/3348)) ([93199d0](https://github.com/IsmaelMartinez/teams-for-linux/commit/93199d0ca5d4dbcd8b0bc58ed7c9aabb5639d334))
+
 ## [2.35.1](https://github.com/IsmaelMartinez/teams-for-linux/compare/v2.35.0...v2.35.1) (2026-12-15)
 
 
